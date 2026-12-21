@@ -1,0 +1,9 @@
+cff-version: 1.2.0
+message: "If you use this software, please cite the manuscript and the underlying databases."
+title: "Network Toxicology Integration of Multi-Database Mining, Machine Learning, and Molecular Docking Computationally Prioritises Candidate Genes Potentially Linking PFOS Exposure to Spermatogenic Dysfunction"
+authors:
+  - family-names: "Qiyu Jiang"
+    given-names: "Qiyu"
+version: "1.0.0"
+date-released: "2026-09-05"
+license: MIT
