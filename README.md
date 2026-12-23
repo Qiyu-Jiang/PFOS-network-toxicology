@@ -1,8 +1,8 @@
-# PFOS-induced spermatogenic dysfunction: network toxicology, machine learning, and cross-species comparison
+# Candidate genes at the intersection of PFOS target networks and spermatogenic dysfunction: network toxicology, machine learning, and cross-species comparison
 
 Analysis code and intermediate results for the manuscript:
 
-> **Network Toxicology Integration of Multi-Database Mining, Machine Learning, and Molecular Docking Computationally Prioritises Candidate Genes at the Intersection of PFOS Target Networks and Genes Dysregulated in Spermatogenic Failure**
+> **Network Toxicology Integration of Multi-Database Mining, Machine Learning, and Molecular Docking Computationally Prioritises Candidate Genes at the Intersection of PFOS Target Networks and Genes Dysregulated in Spermatogenic Dysfunction**
 
 The pipeline integrates multi-database target mining (CTD, SwissTargetPrediction, MalaCards,
 OpenTargets), PPI network analysis (STRING v12.0, Louvain modularity), differential expression
