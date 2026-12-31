@@ -1,0 +1,32 @@
+﻿fold,held_out,n_cand,panel,n_panel,n4,prob,pred
+0,0,86,"[np.str_('GAPDHS'), np.str_('GSTM1')]",2,1,0.9453,1
+1,0,109,"[np.str_('GAPDHS'), np.str_('SMCP')]",2,1,0.4042,0
+2,0,91,"[np.str_('COX6B2'), np.str_('CSAD'), np.str_('DNAH1'), np.str_('PARK7'), np.str_('PDILT')]",5,2,0.6096,1
+3,0,142,"[np.str_('COX6B2'), np.str_('PCSK4')]",2,1,0.9405,1
+4,1,139,"[np.str_('DNAH1'), np.str_('GAPDHS'), np.str_('PARK7'), np.str_('REC8')]",4,3,0.9963,1
+5,1,147,"[np.str_('COX6B2'), np.str_('DNAH1'), np.str_('GAPDHS'), np.str_('PARK7'), np.str_('REC8')]",5,4,0.9106,1
+6,1,141,[np.str_('REC8')],1,1,0.8976,1
+7,1,139,"[np.str_('DNAH1'), np.str_('REC8')]",2,2,0.9713,1
+8,1,143,"[np.str_('COX6B2'), np.str_('DNAH1'), np.str_('GAPDHS'), np.str_('REC8')]",4,4,0.9942,1
+9,1,143,"[np.str_('DNAH1'), np.str_('GAPDHS'), np.str_('PARK7'), np.str_('REC8')]",4,3,0.8601,1
+10,1,143,"[np.str_('COX6B2'), np.str_('DNAH1'), np.str_('GAPDHS'), np.str_('REC8')]",4,4,0.9785,1
+11,1,146,"[np.str_('DNAH1'), np.str_('PARK7'), np.str_('REC8')]",3,2,0.9303,1
+12,1,140,"[np.str_('COX6B2'), np.str_('DNAH1'), np.str_('GAPDHS'), np.str_('REC8')]",4,4,0.9744,1
+13,1,138,"[np.str_('COX6B2'), np.str_('DNAH1'), np.str_('REC8')]",3,3,0.9592,1
+14,1,137,"[np.str_('COX6B2'), np.str_('DNAH1'), np.str_('GAPDHS'), np.str_('REC8')]",4,4,0.9702,1
+15,1,150,"[np.str_('DNAH1'), np.str_('REC8')]",2,2,0.4496,0
+16,1,147,"[np.str_('DNAH1'), np.str_('GAPDHS'), np.str_('REC8')]",3,3,0.859,1
+17,1,147,"[np.str_('COX6B2'), np.str_('REC8'), np.str_('SMCP')]",3,2,0.5864,1
+18,1,144,"[np.str_('DNAH1'), np.str_('GAPDHS'), np.str_('REC8')]",3,3,0.8158,1
+19,1,141,"[np.str_('COX6B2'), np.str_('DNAH1'), np.str_('GAPDHS'), np.str_('REC8')]",4,4,0.9748,1
+20,1,142,"[np.str_('COX6B2'), np.str_('DNAH1'), np.str_('GAPDHS'), np.str_('REC8')]",4,4,0.9799,1
+21,1,138,"[np.str_('COX6B2'), np.str_('DNAH1'), np.str_('REC8')]",3,3,0.972,1
+22,1,132,"[np.str_('COX6B2'), np.str_('DNAH1'), np.str_('GAPDHS'), np.str_('REC8')]",4,4,0.9986,1
+23,1,136,"[np.str_('DNAH1'), np.str_('GAPDHS'), np.str_('REC8')]",3,3,0.9984,1
+24,1,134,"[np.str_('COX6B2'), np.str_('DNAH1'), np.str_('REC8')]",3,3,0.9948,1
+25,1,139,"[np.str_('COX6B2'), np.str_('DNAH1'), np.str_('REC8')]",3,3,0.9962,1
+26,1,133,"[np.str_('DNAH1'), np.str_('GAPDHS'), np.str_('REC8')]",3,3,0.9988,1
+27,1,137,"[np.str_('COX6B2'), np.str_('DNAH1'), np.str_('GAPDHS'), np.str_('REC8')]",4,4,0.9953,1
+28,1,135,"[np.str_('COX6B2'), np.str_('DNAH1'), np.str_('GAPDHS'), np.str_('REC8')]",4,4,0.9967,1
+29,1,142,"[np.str_('COX6B2'), np.str_('DNAH1'), np.str_('REC8')]",3,3,0.9716,1
+30,1,141,"[np.str_('COX6B2'), np.str_('DNAH1'), np.str_('REC8')]",3,3,0.994,1
