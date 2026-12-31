@@ -1,0 +1,20 @@
+item,value
+"PFOS-gene interaction records (all species, 389 genes)",935
+  Homo sapiens,275
+  Mus musculus,451
+  Gadus morhua,101
+  Rattus norvegicus,67
+  other species,41
+389 genes with any record,389
+389 genes with a human record,193
+"389 genes, median records (all species)",2
+"389 genes, median human records",1
+"CTD export Interaction Count >=5 (8,787 entries, all species)",352
+"CTD export Interaction Count >=10 (8,787 entries, all species)",62
+"Raw interaction records >=5 (8,787 entries, all species; bulk file)",320
+"Raw interaction records >=10 (8,787 entries, all species; bulk file)",46
+"Human records >=5 (8,787 entries)",22
+"Human records >=10 (8,787 entries)",2
+Consensus genes with a human record,0
+"Consensus genes, records (all species)",6
+"Consensus genes, co-treatment records",5
