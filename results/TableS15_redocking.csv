@@ -1,0 +1,6 @@
+gene,complex,mode,RMSD_A_seed42,RMSD_A_seed123,RMSD_A_seed2024,note
+lisinopril,1O86,rigid body,0.239,0.225,0.242,reproduced
+lisinopril,1O86,flexible (14 torsions),10.12,10.31,10.098,not reproduced
+enalaprilat,2X90,rigid body,10.682,10.667,10.698,not reproduced
+enalaprilat,2X90,flexible (11 torsions),8.481,8.487,8.542,not reproduced
+"Note: In-place, symmetry-corrected heavy-atom RMSD (no superposition); seeds 42/123/2024.",,,,,,
