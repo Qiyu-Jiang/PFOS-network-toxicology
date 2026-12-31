@@ -1,0 +1,11 @@
+Gene,Tier,Structure,Blind_mean,SD,Best_box,N_boxes,Site_focused,Contacts_blind,Pocket_pLDDT,Note
+NOS1,excluded,4D1N (+HEM),-9.099,0.002,11,39,-8.653,15,—,"contacts: 15 residues + HEM (non-covalent, 2.9 Å; 7.7 Å from Fe); dimer A–D box11 −9.245±0.007, box22 −9.248±0.005"
+OSBP2,prioritized,AF-Q969R2,-8.9,0.07,12,60,,15,94 (87),
+ACE,prioritized,1O86 (+Zn),-8.83,0.046,16,31,-8.891,16,—,overlaps the lisinopril binding cleft (min 1.0 Å from crystal ligand); contacts do not involve the catalytic Zn-coordinating residues (4.3 Å from Zn)
+PARK7,excluded,1P5F,-8.765,0.009,0,15,-5.647,10,—,dimer (pdb1) box0 −8.765 ± 0.014; box2 −8.567 ± 0.312 (unstable); not at Cys106
+GAPDHS,consensus,AF-O14556,-7.72,0.03,26,27,,12,98 (92),
+REC8,consensus,AF-O95072,-7.33,0.14,32,43,,11,90 (76),
+CXXC1,prioritized,AF-Q9P0U4,-7.33,0.05,38,41,,12,88 (77),
+COX6B2,consensus,AF-Q6YFQ2,-7.11,0.04,4,7,,10,79 (51),
+KIRREL3,excluded,AF-Q8IZU9,-6.53,0.02,6,57,,12,88 (79),
+FUS,prioritized,"6G99 (+Zn, +RNA 5-nt)",-5.592,0.023,5,6,-5.31,5,—,contacts: 4 protein residues + U1 (RNA); lowest score; no defined pocket
