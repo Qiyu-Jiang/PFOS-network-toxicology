@@ -1,0 +1,12 @@
+Gene,Tier,Structure Source,PDB/AF ID,Binding Energy (kcal/mol),Rating
+ACE,Network-prioritized,PDB 1O8A,PDB 1O8A,-7.954,Very strong
+OSBP2,Network-prioritized,AlphaFold v6,AF-Q969R2-F1,-7.561,Very strong
+FUS,Network-prioritized,"PDB 6G99 (ZnF pocket, site-specific)",PDB 6G99,-7.46,Very strong
+GAPDHS,Consensus,AlphaFold v6,AF-O14556-F1,-7.287,Very strong
+CXXC1,Network-prioritized,AlphaFold v6,AF-Q9P0U4-F1,-6.888,Strong
+NOS1,Excluded,PDB 4D1N,PDB 4D1N,-6.775,Strong
+COX6B2,Consensus,AlphaFold v6,AF-Q6YFQ2-F1,-6.572,Strong
+REC8,Consensus,AlphaFold v6,AF-O95072-F1,-5.412,Moderate
+KIRREL3,Excluded,AlphaFold v6,AF-Q8IZU9-F1,-4.364,Weak
+PARK7,Excluded,PDB 1P5F,PDB 1P5F,-1.443,Weak
+DNAH1,Consensus,"No AlphaFold v6 model (4,644 aa)",Q9P2D7,,Not docked
