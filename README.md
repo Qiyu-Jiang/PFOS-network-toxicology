@@ -1,4 +1,4 @@
-# Candidate genes at the intersection of PFOS target networks and spermatogenic dysfunction: network toxicology, machine learning, and cross-species comparison
+# Network Toxicology Integration of Multi-Database Mining, Machine Learning, and Molecular Docking Computationally Prioritizes Candidate Genes at the Intersection of PFOS Target Networks and Genes Dysregulated in Spermatogenic Dysfunction
 
 Analysis code and result tables for the manuscript:
 
