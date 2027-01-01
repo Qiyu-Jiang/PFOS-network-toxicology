@@ -17,6 +17,6 @@ This folder is the record behind Table 4, Fig 6, S8 Table and S14 Table of the m
 - `pdb_tiling_boxes.json`, `plddt_boxes.json`: box definitions (centre, size).
 - `pdb_tiling_top5_3seeds.json`, `plddt_top3_3seeds.json`: three-seed scores for the top boxes.
 - `run_record.csv`: the three runs behind each reported value (gene, best box, seed, pose file).
-- 30 pose files (best box x 3 seeds x 10 targets); each pose file carries its affinity in the `REMARK VINA RESULT` line.
+- 30 pose files named `ptop_<gene>_<box>_s<seed>.pdbqt` (reported best box x 3 seeds x 10 targets); each pose file carries its affinity in the `REMARK VINA RESULT` line.
 
 Vina's stdout was not saved at run time; the affinity of every run is recorded both in the pose file header and in the JSON score files.
